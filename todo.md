@@ -1,0 +1,3 @@
+- [x] Upload and use the supplied replacement building mask in the post-video hero.
+- [x] Replace coarse video seeking with continuous scroll-controlled playback.
+- [x] Verify the smooth opening interaction and save a revised checkpoint.
